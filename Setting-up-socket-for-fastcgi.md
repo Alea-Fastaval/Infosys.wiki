@@ -1,0 +1,1 @@
+# How to set up a unix socket for fastcgi
