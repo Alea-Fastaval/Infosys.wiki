@@ -10,4 +10,5 @@
 * Update dates in gdsvagter - 
 [useful commands for this](https://github.com/DreamSpawn/Infosys/wiki/Useful-SQL-commands)
 * [Set up socket for fastcgi](https://github.com/DreamSpawn/Infosys/wiki/Setting-up-socket-for-fastcgi) to use in ngninx config
+* add directory ./public/uploads
 * Add site to nginx that uses the new repo
