@@ -8,5 +8,5 @@
 * Copy database from last year
 * Reset signup (check error log to see which tables need to be emptied)
 * Update dates in gdsvagter
-* 
+* [Set up socket for fastcgi](https://github.com/DreamSpawn/Infosys/wiki/Setting-up-socket-for-fastcgi) to use in ngninx config
 * Add site to nginx that uses the new repo
