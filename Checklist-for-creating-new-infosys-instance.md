@@ -12,3 +12,6 @@
 * add directory ./public/uploads
 * Add site to nginx that uses the new repo
 * Reset signup (check error log to see which tables need to be emptied)
+
+Note:
+* If you're moving the old infosys, make sure to get Peter to add the host to the certificate on the proxy
