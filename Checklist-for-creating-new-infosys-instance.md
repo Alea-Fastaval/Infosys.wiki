@@ -2,8 +2,8 @@
 
 * Set up a database
 * Check out infosys repository
-* run ./docker/composer-installer.sh
-* run ./docker/composer.phar install 
+* run <site root>/docker/composer-installer.sh
+* run <site root>/docker/composer.phar install 
 * Create config.ini file in ./include/
 * Copy database from last year
 * Update dates in gdsvagter and indgang - 
@@ -13,5 +13,7 @@
 * Add site to nginx that uses the new repo
 * Reset signup (check error log to see which tables need to be emptied)
 
-Note:
-* If you're moving the old infosys, make sure to get Peter to add the host to the certificate on the proxy
+For moving the old instance:
+* Change the nginx configuration to the new host (infosysXXXX.fastaval.dk)
+* Change the <site root>/include/config.ini so app.public_uri points to the new host
+* Get Peter to add the host to the certificate on the proxy
