@@ -6,7 +6,7 @@
 * run \<site root\>/docker/composer.phar install 
 * Create config.ini file in ./include/
 * Copy database from last year
-* Update dates in gdsvagter and indgang - 
+* Update dates in gdsvagter, indgang and madtider - 
 [useful commands for this](https://github.com/DreamSpawn/Infosys/wiki/Useful-SQL-commands)
 * [Set up socket for fastcgi](https://github.com/DreamSpawn/Infosys/wiki/Setting-up-socket-for-fastcgi) to use in ngninx config
 * add directory ./public/uploads
