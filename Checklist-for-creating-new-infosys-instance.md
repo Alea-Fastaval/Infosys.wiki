@@ -12,6 +12,7 @@
 * [Set up socket for fastcgi](https://github.com/DreamSpawn/Infosys/wiki/Setting-up-socket-for-fastcgi) to use in ngninx config
 * add directory ./public/uploads
 * Add site to nginx that uses the new repo
+* Set up crontab for email reminders
 
 For moving the old instance:
 * Change the nginx configuration to the new host (infosysXXXX.fastaval.dk)
