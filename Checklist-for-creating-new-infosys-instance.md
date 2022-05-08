@@ -6,8 +6,8 @@
 * run \<site root\>/docker/composer.phar install 
 * Create config.ini file in ./include/
 * Copy database from last year
-* Add site to nginx that uses the new repo
 * [Set up socket for fastcgi](https://github.com/DreamSpawn/Infosys/wiki/Setting-up-socket-for-fastcgi) to use in ngninx config
+* Add site to nginx that uses the new repo
 * Reset signup (check error log to see which tables need to be emptied)
 * Update dates in gdsvagter, indgang and madtider - 
 [useful commands for this](https://github.com/DreamSpawn/Infosys/wiki/Useful-SQL-commands)
