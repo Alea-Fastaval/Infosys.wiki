@@ -11,3 +11,13 @@ to
 `$instance = new $classname();`  
 `@$obj =& $instance;`  
 seems to work
+
+***
+Getting an error related to `PHP Fatal error:  Declaration of & Image_Barcode_ean13::draw`
+
+* /usr/share/php/Image/Barcode/ean13.php line 156 doesn't work on newer versions of PHP where function signature has to match
+changing it from  
+`function &draw($text, $imgtype = 'png')`  
+to  
+`function &draw($text, $type = 'int25', $imgtype = 'png', $bSendToBrowser = true, $height = 60, $barwidth = 1)`  
+seems to work
