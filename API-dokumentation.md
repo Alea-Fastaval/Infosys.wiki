@@ -72,7 +72,7 @@ Response JSON:
 
 Request vars:  
 data - JSON structure that contains one of the following entries:  
-gcm_id
+gcm_id  
 apple_id
 
 *should probably add a password check or something
