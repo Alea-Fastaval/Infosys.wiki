@@ -1,5 +1,5 @@
-POST `api/v:version:/user/:id:`  
-`:version:` - integer versionsnummer (3 er nyeste)
+### POST `api/v:version:/user/:id:`  
+`:version:` - integer versionsnummer (3 er nyeste)  
 `:id:` - deltagernummer  
 
 Request vars:  
@@ -67,4 +67,17 @@ Response JSON:
 }
 ```
 ***
+### POST `api/user/:id:/register`  
+`:id:` - deltagernummer  
 
+Request vars:  
+data - JSON structure that contains one of the following entries:  
+gcm_id
+apple_id
+
+*should probably add a password check or something
+
+Response:  
+400 - user doesn't exist  
+500 - an internal error happened while trying to register and message the user
+200 - success
