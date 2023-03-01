@@ -30,6 +30,7 @@ Response JSON:
       "time_id": integer, id for madtid
       "text_da": string, kort beskrivelse af mad
       "text_en": string, kort beskrivelse af mad på engelsk
+      "recieved": integer, 0 = ikke udleveret
     }
   ], 
   "wear": [
