@@ -76,6 +76,14 @@ data - JSON structure that contains one of the following entries:
 gcm_id  
 apple_id
 
+or have a JSON request body containing the same information as above.  
+Example:
+```
+{
+  "gcm_id": "<token>"
+}
+```
+
 *should probably add a password check or something
 
 Response:  
