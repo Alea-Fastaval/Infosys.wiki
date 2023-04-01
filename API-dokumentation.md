@@ -8,38 +8,38 @@ pass - deltager kode
 Response JSON:  
 ```json
 {
-  "id": integer, // deltagernummer 
-  "name": string, // fulde navn
-  "checked_in": integer, // 1 = ja, 0 = nej
-  "messages": string, // felt med beskeder specifikt til deltageren
+  "id": 1234, // integer - deltagernummer 
+  "name": "string", // fulde navn
+  "checked_in": 0, // 1 = ja, 0 = nej
+  "messages": "string", // felt med beskeder specifikt til deltageren
   "sleep": {
     "id": 1,
-    "access": integer, // 1 = har sovebillet, 0 = ingen sove billet
-    "mattress": integer, // 1 = har lejet madras, 0 = ikke lejet madras
-    "area_name": string, // navn på sovesal
-    "area_id": string, // id på soveområde
+    "access": 0, // 1 = har sovebillet, 0 = ingen sove billet
+    "mattress": 0, // 1 = har lejet madras, 0 = ikke lejet madras
+    "area_name": "string", // navn på sovesal
+    "area_id": "string", // id på soveområde
   }
   "category": string, // navn på brugerkategori
   "food": [
     {
-      "time": integer, // unix timestamp
-      "time_end": integer, // unix time stamp
-      "title_da": string, // mad kategori
-      "title_en": string, // kategori engelsk
-      "food_id": integer, // kategori id
-      "time_id": integer, // id for madtid
-      "text_da": string, // kort beskrivelse af mad
-      "text_en": string, // kort beskrivelse af mad på engelsk
-      "recieved": integer, // 0 = ikke udleveret
+      "time": 1234, // integer - unix timestamp
+      "time_end": 1234, // integer - unix time stamp
+      "title_da": "string", // mad kategori
+      "title_en": "string", // kategori engelsk
+      "food_id": 1234, // integer - kategori id
+      "time_id": 1234, // integer - id for madtid
+      "text_da": "string", // kort beskrivelse af mad
+      "text_en": "string", // kort beskrivelse af mad på engelsk
+      "received": 0, // 0 = ikke udleveret
     }
   ], 
   "wear": [
     {
-      "amount": integer, // antal
-      "title_da": string, // navn på wear (inklusiv størrelse og model etc.)
-      "title_en": string, // engelsk navn på wear
-      "wear_id": integer, // id på wear
-      "received": integer, // 1 = udleveret, 0 = ikke udleveret
+      "amount": 0, // integer - antal
+      "title_da": "string", // navn på wear (inklusiv størrelse og model etc.)
+      "title_en": "string", // engelsk navn på wear
+      "wear_id": 0, // integer - id på wear
+      "received": 0, // integer - 1 = udleveret, 0 = ikke udleveret
     }
   ],
   "scheduling": [ elementer er sorteret efter start tidspunkt
