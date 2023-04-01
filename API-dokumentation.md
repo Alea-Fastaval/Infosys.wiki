@@ -62,7 +62,7 @@ Response JSON:
       "meet_room_name": "string", // navn på mødelokale for spilstart
     }
   ],
-  "barcode": integer, // nummer til stregkode
+  "barcode": 1234, // integer - nummer til stregkode
   "otto_party": [], // array af fest relaterede elementer (bruges ikke længere)
   ""
 }
