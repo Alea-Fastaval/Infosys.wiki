@@ -6,64 +6,64 @@ Request vars:
 pass - deltager kode  
 
 Response JSON:  
-```
+```json
 {
-  "id": integer, deltagernummer 
-  "name": string, fulde navn
-  "checked_in": integer, 1 = ja, 0 = nej
-  "messages": string, felt med beskeder specifikt til deltageren
+  "id": integer, // deltagernummer 
+  "name": string, // fulde navn
+  "checked_in": integer, // 1 = ja, 0 = nej
+  "messages": string, // felt med beskeder specifikt til deltageren
   "sleep": {
     "id": 1,
-    "access": integer, 1 = har sovebillet, 0 = ingen sove billet
-    "mattress": integer, 1 = har lejet madras, 0 = ikke lejet madras
-    "area_name": string, navn på sovesal
-    "area_id": string, id på soveområde
+    "access": integer, // 1 = har sovebillet, 0 = ingen sove billet
+    "mattress": integer, // 1 = har lejet madras, 0 = ikke lejet madras
+    "area_name": string, // navn på sovesal
+    "area_id": string, // id på soveområde
   }
-  "category": string, navn på brugerkategori
+  "category": string, // navn på brugerkategori
   "food": [
     {
-      "time": integer, unix timestamp
-      "time_end": integer, unix time stamp
-      "title_da": string, mad kategori
-      "title_en": string, kategori engelsk
-      "food_id": integer, kategori id
-      "time_id": integer, id for madtid
-      "text_da": string, kort beskrivelse af mad
-      "text_en": string, kort beskrivelse af mad på engelsk
-      "recieved": integer, 0 = ikke udleveret
+      "time": integer, // unix timestamp
+      "time_end": integer, // unix time stamp
+      "title_da": string, // mad kategori
+      "title_en": string, // kategori engelsk
+      "food_id": integer, // kategori id
+      "time_id": integer, // id for madtid
+      "text_da": string, // kort beskrivelse af mad
+      "text_en": string, // kort beskrivelse af mad på engelsk
+      "recieved": integer, // 0 = ikke udleveret
     }
   ], 
   "wear": [
     {
-      "amount": integer, antal
-      "title_da": string, navn på wear (inklusiv størrelse og model etc.)
-      "title_en": string, engelsk navn på wear
-      "wear_id": integer, id på wear
-      "received": integer, 1 = udleveret, 0 = ikke udleveret
+      "amount": integer, // antal
+      "title_da": string, // navn på wear (inklusiv størrelse og model etc.)
+      "title_en": string, // engelsk navn på wear
+      "wear_id": integer, // id på wear
+      "received": integer, // 1 = udleveret, 0 = ikke udleveret
     }
   ],
   "scheduling": [ elementer er sorteret efter start tidspunkt
     {
-      "type": string, 'activity' eller 'gds',
-      "activity_type": string, 'gds'/'spilleder'/'rolle'/'braet'/'ottoviteter'/'junior'
-      "id": integer, id på aktivitet eller gds opgave
-      "schedule_id": integer, id på afvikling eller gds tjans
-      "title_da": string, navn på aktivitet eller gds opgave
-      "title_en": string, navn på engelsk
-      "start": integer, unix time stamp
-      "stop": integer, unix time stamp
-      "room_da": string, navn på lokale
-      "room_en": string, lokale navn på engelsk
+      "type": string, // 'activity' eller 'gds',
+      "activity_type": string, // 'gds'/'spilleder'/'rolle'/'braet'/'ottoviteter'/'junior'
+      "id": integer, // id på aktivitet eller gds opgave
+      "schedule_id": integer, // id på afvikling eller gds tjans
+      "title_da": string, // navn på aktivitet eller gds opgave
+      "title_en": string, // navn på engelsk
+      "start": integer, // unix time stamp
+      "stop": integer, // unix time stamp
+      "room_da": string, // navn på lokale
+      "room_en": string, // lokale navn på engelsk
       
-      "play_room_id": integer, spillokale id for spilledere
-      "play_room_name": string, lokale navn for spilledere
+      "play_room_id": integer, // spillokale id for spilledere
+      "play_room_name": string, // lokale navn for spilledere
 
-      "meet_room_id": integer, mødelokale for spilstart
-      "meet_room_name": string, navn på mødelokale for spilstart
+      "meet_room_id": integer, // mødelokale for spilstart
+      "meet_room_name": string, // navn på mødelokale for spilstart
     }
   ],
-  "barcode": , nummer til stregkode
-  "otto_party": [], array af fest relaterede elementer (bruges ikke længere)
+  "barcode": integer, // nummer til stregkode
+  "otto_party": [], // array af fest relaterede elementer (bruges ikke længere)
   ""
 }
 ```
@@ -78,7 +78,7 @@ apple_id
 
 or have a JSON request body containing the same information as above.  
 Example:
-```
+```json
 {
   "gcm_id": "<token>"
 }
