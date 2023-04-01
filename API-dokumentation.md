@@ -90,3 +90,20 @@ Response:
 400 - user doesn't exist  
 500 - an internal error happened while trying to register and message the user
 200 - success
+***
+### POST `api/messages/:id:`  
+`:id:` - deltagernummer  
+
+Request vars:  
+pass - deltager kode  
+
+Response JSON:  
+```json
+[
+  {
+    "sent_time": integer // Unix time stamp
+    "en": string // Message text in English
+    "da": string // Message text in Danish
+  }
+]
+```
