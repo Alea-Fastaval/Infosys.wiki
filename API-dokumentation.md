@@ -44,22 +44,22 @@ Response JSON:
   ],
   "scheduling": [ elementer er sorteret efter start tidspunkt
     {
-      "type": string, // 'activity' eller 'gds',
-      "activity_type": string, // 'gds'/'spilleder'/'rolle'/'braet'/'ottoviteter'/'junior'
-      "id": integer, // id på aktivitet eller gds opgave
-      "schedule_id": integer, // id på afvikling eller gds tjans
-      "title_da": string, // navn på aktivitet eller gds opgave
-      "title_en": string, // navn på engelsk
-      "start": integer, // unix time stamp
-      "stop": integer, // unix time stamp
-      "room_da": string, // navn på lokale
-      "room_en": string, // lokale navn på engelsk
+      "type": "string", // 'activity' eller 'gds',
+      "activity_type": "string", // 'gds'/'spilleder'/'rolle'/'braet'/'ottoviteter'/'junior'
+      "id": 1234, // integer - id på aktivitet eller gds opgave
+      "schedule_id": 1234, // integer - id på afvikling eller gds tjans
+      "title_da": "string", // navn på aktivitet eller gds opgave
+      "title_en": "string", // navn på engelsk
+      "start": 1234, // integer - unix time stamp
+      "stop": 1234, // integer - unix time stamp
+      "room_da": "string", // navn på lokale
+      "room_en": "string", // lokale navn på engelsk
       
-      "play_room_id": integer, // spillokale id for spilledere
-      "play_room_name": string, // lokale navn for spilledere
+      "play_room_id": 0, // integer - spillokale id for spilledere
+      "play_room_name": "string", // lokale navn for spilledere
 
-      "meet_room_id": integer, // mødelokale for spilstart
-      "meet_room_name": string, // navn på mødelokale for spilstart
+      "meet_room_id": 0, // integer - mødelokale for spilstart
+      "meet_room_name": "string", // navn på mødelokale for spilstart
     }
   ],
   "barcode": integer, // nummer til stregkode
