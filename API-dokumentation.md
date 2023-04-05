@@ -44,8 +44,8 @@ Response JSON:
   ],
   "scheduling": [ elementer er sorteret efter start tidspunkt
     {
-      "type": "string", // 'activity' eller 'gds',
-      "activity_type": "string", // 'gds'/'spilleder'/'rolle'/'braet'/'ottoviteter'/'junior'
+      "type": "string", // 'activity' | 'gds',
+      "activity_type": "string", // 'gds' | 'spilleder' | 'rolle' | 'braet' | 'ottoviteter' | 'junior' | 'system'
       "id": 1234, // integer - id på aktivitet eller gds opgave
       "schedule_id": 1234, // integer - id på afvikling eller gds tjans
       "title_da": "string", // navn på aktivitet eller gds opgave
