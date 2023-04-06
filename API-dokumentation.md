@@ -1,4 +1,4 @@
-### POST `api/v:version:/user/:id:`  
+### POST `/api/v:version:/user/:id:`  
 `:version:` - integer versionsnummer (3 er nyeste)  
 `:id:` - deltagernummer  
 
@@ -68,7 +68,7 @@ Response JSON:
 }
 ```
 ***
-### POST `api/user/:id:/register`  
+### POST `/api/user/:id:/register`  
 `:id:` - deltagernummer  
 
 Request vars:  
@@ -91,7 +91,7 @@ Response:
 500 - an internal error happened while trying to register and message the user
 200 - success
 ***
-### POST `api/messages/:id:`  
+### POST `/api/messages/:id:`  
 `:id:` - deltagernummer  
 
 Request vars:  
@@ -105,5 +105,19 @@ Response JSON:
     "en": string // Message text in English
     "da": string // Message text in Danish
   }
+]
+```
+***
+### POST/GET `/api/boardgameloans/:id:`
+`:id:` - deltagernummer
+
+Response JSON:  
+```json
+[
+    {
+        "boardgame_id": integer // ID of the boardgame
+        "loan_time": integer // Unix timestamp for time of lending the game
+        "return_time": integer|null // Unix timestamp for time of returning the game or null if still in use
+    }
 ]
 ```
