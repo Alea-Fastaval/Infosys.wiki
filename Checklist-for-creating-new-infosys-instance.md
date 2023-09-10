@@ -15,4 +15,3 @@
 For moving the old instance:
 * Change the nginx configuration to the new host (infosysXXXX.fastaval.dk)
 * Change the \<site root\>/include/config.ini so app.public_uri points to the new host
-* Get Peter to add the host to the certificate on the proxy
