@@ -10,7 +10,6 @@
 * Reset signup (check error log to see which tables need to be emptied)
 * Update dates in gdsvagter, indgang and madtider - 
 [useful commands for this](https://github.com/DreamSpawn/Infosys/wiki/Useful-SQL-commands)
-* add directory ./public/uploads
 * Set up crontab for email reminders
 
 For moving the old instance:
