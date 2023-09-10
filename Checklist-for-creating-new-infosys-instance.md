@@ -2,7 +2,7 @@
 
 * Set up a database
 * Check out infosys repository
-* run composer install in <site root> 
+* run composer install in \<site root\> 
 * Create config.ini file in ./include/
 * Copy database from last year
 * [Set up socket for fastcgi](https://github.com/DreamSpawn/Infosys/wiki/Setting-up-socket-for-fastcgi) to use in ngninx config
