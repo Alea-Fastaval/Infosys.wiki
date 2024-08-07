@@ -3,6 +3,7 @@
 * Set up a database
 * Check out infosys repository
 * run composer install in \<site root\> 
+* Create and download key for Firebase
 * Create config.ini file in ./include/
 * Copy database from last year
 * [Set up socket for fastcgi](https://github.com/DreamSpawn/Infosys/wiki/Setting-up-socket-for-fastcgi) to use in ngninx config
@@ -11,7 +12,6 @@
 * Update dates in gdsvagter, indgang and madtider - 
 [useful commands for this](https://github.com/DreamSpawn/Infosys/wiki/Useful-SQL-commands)
 * Set up crontab for email reminders
-* Create and download key for Firebase
 
 For moving the old instance:
 * Change the nginx configuration to the new host (infosysXXXX.fastaval.dk)
