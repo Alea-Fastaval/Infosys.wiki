@@ -11,6 +11,7 @@
 * Update dates in gdsvagter, indgang and madtider - 
 [useful commands for this](https://github.com/DreamSpawn/Infosys/wiki/Useful-SQL-commands)
 * Set up crontab for email reminders
+* Create and download key for Firebase
 
 For moving the old instance:
 * Change the nginx configuration to the new host (infosysXXXX.fastaval.dk)
